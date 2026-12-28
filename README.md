@@ -1,84 +1,44 @@
-# WildCat-Alpha
-Alpha ver. of Wildcat
+WildCat-Alpha
 
+About the Project:
+WildCat-Alpha is an early version of WildCat, a game we developed as part of a college group project.
+The project gave us the opportunity to work together and learn more about game development using Unity and Blender. We wanted to put our skills into practice by creating a game, designing our own assets, writing scripts and bringing everything together.
+We used Notion to organise our work, share ideas, assign tasks and keep track of everyone's contributions throughout development.
 
-Using Notion we were able to plan our roles and share our ideas:
-https://www.notion.so/WILDCAT-461e49e5e6cc4cc99fb670aede3af98d?pvs=4
+Team Members & Contributions:
+Nicole
+-Found and implemented background images for the game.
+-Worked on the trash bin system and bin spawning.
+-Created the trash assets and particle effects.
+-Implemented the fish coin spawner.
+-Worked on the bin controls.
+-Created the main menu.
+-Added a link to the GitHub repository in the game menu.
+AJ
+-Worked on the player controls.
+-Helped develop the bin controls.
+-Created the 3D cat model using Blender.
+-Created the trash bin and trash assets.
+-Found background music and sound effects.
+-Worked on exporting Blender assets into Unity.
+Sofi
+-Contributed to the development and planning of the game.
+-Researched background music.
+-Looked for suitable sound effects.
+-Searched for level-up music.
+-Helped gather resources and references for the project.
 
-Other commits - https://github.com/NicoleB59/WildcatAlpha
+Tools Used:
+Unity - Game development.
+Blender - 3D modelling and asset creation.
+Notion - Planning, organising tasks, and sharing ideas.
+GitHub - Version control and project sharing.
+Project Planning & References
 
-### Nicole
+We used Notion throughout the project to keep everything organised and make it easier for everyone to share their work and ideas.
 
-mnbulalacao2022@gmail.com
+This is a college group project made for educational purposes. It represents our work and progress as students learning about game development.
 
-- [x]  Find a proper background of the game
+The Alpha version is not a finished game and some features may still be incomplete or need improvement. Our main goal was to gain experience, learn from each other and create something together while developing our skills.
 
-[Background images](https://www.notion.so/Background-images-88a7d69313614ea3b19475f34779045a?pvs=21)
-
-- [ ]  Coding →
-    - [x]  Background 1/2
-    - [x]  GitHub Link
-    - [x]  Bin - Has to have bin Particles / shoots trash
-    - [x]  Trash Asset
-    - [x]  Bin Spawner
-        - [ ]  1/2 Bin Controls
-    - [x]  Fish Coin Spawner
-    - [x]  Bin Controls
-    - [x]  Menu
-        - [x]  Menu should also include a link to code Repo on GitHub.
-        - [ ]  Menu Music
-        
-
----
-
-### AJ
-
-allejane6@gmail.com
-
-- [x]  Coding →
-    - [x]  PlayerControls
-    - [ ]  1/2 Bin Controls
-- [x]  Found sounds and music for game
-- [x]  Find Cute obstacles to use
-    - [x]  Make Cat Model
-    - [x]  Make bin assests
-    - [x]  trash Assests
-
-### Assets created:
-
-[CAT MODEL](https://www.notion.so/CAT-MODEL-9a60716546314fae9b997ad55e030aaf?pvs=21)
-
-[BIN ASSET](https://www.notion.so/BIN-ASSET-5e59d2cfa21c4de09c1647c6e2831daa?pvs=21)
-
-### Exporting Assets from Blender to Unity:
-
-[BLENDER TO UNITY (CAT & TRASH BIN)](https://www.notion.so/BLENDER-TO-UNITY-CAT-TRASH-BIN-320b749084fc440f9b78169400c23a94?pvs=21)
-
-### Sounds found:
-
-[Background music](https://www.notion.so/Background-music-5ad26d9ab1ed48e6b52b63c1ceee8bb0?pvs=21)
-
-[Sound effects](https://www.notion.so/Sound-effects-9a873e4542f541679d590ad617e43539?pvs=21)
-
-[Menu Music](https://www.notion.so/Menu-Music-9c06b778ed1f4264a76b89c5607d0703?pvs=21)
-
-[Level Up music](https://www.notion.so/Level-Up-music-8e82bd4485f149c9a37430d31a6e61df?pvs=21)
-
----
-
-### Sofi
-
-sofimeilal16@gmail.com
-
-- [ ]  Coding →
-- [ ]  Background
-- [ ]  Find songs →
-- [ ]  Background music
-- [ ]  Sound Effects
-- [ ]  Level Up Music
-
-References:
-
-Blender FBX to Unity - [https://youtu.be/ysl0qYq5p9w?si=P8_JF3coeyGN6iTG](https://www.youtube.com/watch?v=ysl0qYq5p9w)https://www.youtube.com/watch?v=ysl0qYq5p9w
-
-
+Thanks for checking out WildCat-Alpha!
